@@ -1,0 +1,21 @@
+.main_div{
+    display: flex;
+    align-items: center;
+    gap :20px
+}
+.content{
+    width:50%;
+    display:inline-block;
+    vertical-align: top;
+    
+}
+.image{
+        width:50%;
+        display:inline-block
+
+       
+
+}
+.image img{
+    width:200px
+}
